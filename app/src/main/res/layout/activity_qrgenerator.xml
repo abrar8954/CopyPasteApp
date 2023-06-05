@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#3C3B3B"
+    tools:context=".Qrgenerator">
+
+    <EditText
+        android:id="@+id/qrinput"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:ems="10"
+        android:hint="Enter text here"
+        android:inputType="textPersonName"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#FFFFFF"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/gebtn"
+        android:layout_width="120dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/custombtnpaste"
+        android:text="Generate"
+        app:layout_constraintEnd_toEndOf="@+id/qrinput"
+        app:layout_constraintStart_toStartOf="@+id/qrinput"
+        app:layout_constraintTop_toBottomOf="@+id/qrinput" />
+
+    <ImageView
+        android:id="@+id/qrplaceholder"
+        android:layout_width="321dp"
+        android:layout_height="321dp"
+        android:layout_marginTop="10dp"
+        android:background="#C6C2C2"
+        app:layout_constraintEnd_toEndOf="@+id/gebtn"
+        app:layout_constraintStart_toStartOf="@+id/gebtn"
+        app:layout_constraintTop_toBottomOf="@+id/gebtn" />
+
+    <!--    <Button-->
+    <!--        android:id="@+id/scanbtn"-->
+    <!--        android:layout_width="wrap_content"-->
+    <!--        android:layout_height="wrap_content"-->
+    <!--        android:text="scan"-->
+    <!--        app:layout_constraintEnd_toEndOf="@+id/qrplaceholder"-->
+    <!--        app:layout_constraintStart_toStartOf="@+id/qrplaceholder"-->
+    <!--        app:layout_constraintTop_toBottomOf="@+id/qrplaceholder" />-->
+</androidx.constraintlayout.widget.ConstraintLayout>

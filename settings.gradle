@@ -1,0 +1,2 @@
+rootProject.name = "Easier copy paste"
+include ':app'

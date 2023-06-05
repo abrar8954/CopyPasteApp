@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "140599338699",
+    "project_id": "text--recoginition-app",
+    "storage_bucket": "text--recoginition-app.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:140599338699:android:5bf648fdde88a54a7c5d4e",
+        "android_client_info": {
+          "package_name": "com.abrarsardar.easiercopypaste"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "140599338699-nm4bbopfif4cf9ivbjvufnb3vfsdnll4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEHcfeFp0W8DvP1Ce2WzvibAxEAQhIlgM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "140599338699-nm4bbopfif4cf9ivbjvufnb3vfsdnll4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
